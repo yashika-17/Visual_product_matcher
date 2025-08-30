@@ -1,17 +1,4 @@
----
-title: Visual Product Matcher
-emoji: 🏃
-colorFrom: purple
-colorTo: red
-sdk: gradio
-sdk_version: 5.43.1
-app_file: app.py
-pinned: false
-license: mit
-short_description: A Gradio app for visual product matching using AI
----
 
----
 
 # Visual Product Matcher
 
@@ -76,8 +63,8 @@ Built using **state-of-the-art vision-language models**, this project is designe
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/your-username/visual-product-matcher.git
-   cd visual-product-matcher
+   git clone https://github.com/yashika-17/Visual_product_matcher.git
+   cd Visual_product_matcher
    ```
 
 2. Install dependencies:
