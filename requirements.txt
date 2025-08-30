@@ -1,0 +1,11 @@
+
+requests
+gradio
+pandas
+numpy
+scikit-learn
+sentence-transformers
+torch
+torchvision
+Pillow
+
